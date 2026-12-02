@@ -1,5 +1,5 @@
-deedles.dev/tray v0.2.0 h1:idycIgJvxeKgCUGqNh6UbokUYEjBDTa55KK3pNSOYes=
-deedles.dev/tray v0.2.0/go.mod h1:sWWCLEqHWHcrUO/2HNKUriTixk2+ZQBoAibFGGO50bI=
+deedles.dev/tray v0.2.1 h1:WxOaN/vQZxtmVEtFLai9u5rfuGfFGQv3+ozMBf5+CiE=
+deedles.dev/tray v0.2.1/go.mod h1:sWWCLEqHWHcrUO/2HNKUriTixk2+ZQBoAibFGGO50bI=
 github.com/diamondburned/gotk4-adwaita/pkg v0.0.0-20260808200908-d4aecaa0ff32 h1:1EATAO7ZRrY7B7lt6djCzGnLPlKXPzuOuwPzDSF7jT0=
 github.com/diamondburned/gotk4-adwaita/pkg v0.0.0-20260808200908-d4aecaa0ff32/go.mod h1:ZzYiyPe0TqsukfPHi0sK/WwKzm0wIJdSRylLnuvAZNw=
 github.com/diamondburned/gotk4/pkg v0.4.1 h1:w4BwVUUBkKyNLz5HKHN2Oz3kZCTLHfpfKgB/su1p6uo=
